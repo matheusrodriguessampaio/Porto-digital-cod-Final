@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cabecalho">
+            <header>
+                <a href="home.html">
+                    <img src="logo.png" alt="logoBB" width="50">
+                </a>
+                <h2>Banco Digital AI-Powered</h2>
+            </header>
+        </div>
+
+        <main>
+            <form onsubmit="event.preventDefault(); window.location.href='Principal.html';">
+                <h1>Preencha os campos abaixo:</h1>
+
+                <div class="campo">
+                    <label for="cpf">CPF:</label>
+                    <input type="text" autocomplete="off" minlength="14" maxlength="14" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9.-]/g, '')" id="cpf" name="cpf" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">SENHA:</label>
+                    <input type="password" minlength="8" id="senha" name="senha" required>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" class="botao">Entrar</button>
+                </div>
+            </form>
+        </main>
+
+        <div class="rodape">
+            <footer></footer>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
